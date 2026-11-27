@@ -282,10 +282,11 @@
         "contents": [
             "**19365 Address File [NAG]",
             "**19440 Shopping List [NAG]",
-            "**46385 Surround",
+            "0046385 Surround",
             "**19767 Bank Account [NAG]"
         ],
-        "name": "Family Pack"
+        "name": "Family Pack",
+        "url": "https://spectrumcomputing.co.uk/preservation/add/public/history_publishers.php?filter_id=7950"
     },
     "0023005": {
         "contents": [

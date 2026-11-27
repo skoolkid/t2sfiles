@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0039730/TowersOfHanoi.tap.zip
+--tape-name "TowersOfHanoi.tap"
+--tape-sum 82122674e45fa1b4dfae6c82852c3cf0
+--start 1343
+--sim-load-config finish-tape=1

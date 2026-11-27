@@ -535,6 +535,7 @@
 0036707 DEM *    Anteater
 0036900 ADD *    Rock Star Ate My Hamster: Millennium
 0036935 NTA *    Greed
+0036999 NTA *    The Ring of the Inka - Sir Clive Edition
 0037000 RUI *    Atlantis
 0037096 DEM *    Tetris
 0037177 NTA *    Eye Gambler
@@ -589,6 +590,7 @@
 0039428 BMD *    Super Lander
 0039434 DEM *    Bruxólico
 0039437 NAG *    Wordsearch Generator
+0039535 NTA *    Fishing Simulator
 0039674 NAG *    Election Special
 0039776 NAG *    Wordsearch
 0041247 NAG *    Scene+ 014

@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0039817/Weight-Lifting.tap.zip
+--tape-name "Weight-Lifting.tap"
+--tape-sum 2d089d0134038f2ab67e7768a50df7da
+--start 1343
+--sim-load-config finish-tape=1
