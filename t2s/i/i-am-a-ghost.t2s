@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0043274/IAmAGhost.tap.zip
+--tape-name "IAmAGhost.tap"
+--tape-sum 45525b7f4a511fe39c494e58d432822c
+--start 1343
+--sim-load-config finish-tape=1

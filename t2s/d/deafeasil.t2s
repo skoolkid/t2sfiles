@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0043273/Deafeasil.tap.zip
+--tape-name "Deafeasil.tap"
+--tape-sum 4b4117d98d28a0ec580cfabdfc08243a
+--start 1343
+--sim-load-config finish-tape=1

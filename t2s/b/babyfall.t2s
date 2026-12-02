@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0042345/Babyfall.tap.zip
+--tape-name "Babyfall.tap"
+--tape-sum c0d6cc020eeb1d8d6269c9a0d9a88f87
+--start 1343
+--sim-load-config finish-tape=1

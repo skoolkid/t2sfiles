@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0040000/WildSpectraThe.tap.zip
+--tape-name "WildSpectraThe.tap"
+--tape-sum 14fbdea2fc7f071891c3ec3865045bb1
+--start 1343
+--sim-load-config finish-tape=1

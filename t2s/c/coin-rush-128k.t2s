@@ -1,0 +1,6 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046459/CoinRush.tzx.zip
+--tape-name "CoinRush.tzx"
+--tape-sum 23eeeba3a4bcad945c8f71779ad82918
+--start 46491
+--sim-load-config machine=128
+--sim-load-config finish-tape=1

@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0043215/EnterThePrilel.tzx.zip
+--tape-name "EnterThePrilel.tzx"
+--tape-sum f941a3229a201b4998726caac2ce53aa
+--start 1343
+--sim-load-config finish-tape=1

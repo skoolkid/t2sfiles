@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046327/TetrisZX(128K).tap.zip
+--tape-name "TetrisZX(128K).tap"
+--tape-sum 88fa1e03dbda3705abb78b5dc152c805
+--start 53760
+--sim-load-config machine=128

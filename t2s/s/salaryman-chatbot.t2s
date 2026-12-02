@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046461/SalarymanChatbot.tap.zip
+--tape-name "SalarymanChatbot.tap"
+--tape-sum 724d0fb303ee94015374710f9818d978
+--start 1343
+--sim-load-config finish-tape=1

@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0039257/DemasiadoParaUmDia.tzx.zip
+--tape-name "DemasiadoParaUmDia.tzx"
+--tape-sum 8e468dbf2c5ccaa9991ca0f8ded2bf49
+--start 34905
+--sim-load-config machine=128

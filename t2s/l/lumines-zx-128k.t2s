@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0045772/LuminesZX.tap.zip
+--tape-name "LuminesZX.tap"
+--tape-sum 01568caa5142396cfe0c77dfc40ee138
+--start 33156
+--sim-load-config machine=128

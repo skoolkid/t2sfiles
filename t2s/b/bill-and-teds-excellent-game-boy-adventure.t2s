@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046326/BillTedsExcellentGameBoyAdventure.tap.zip
+--tape-name "BillTedsExcellentGameBoyAdventure.tap"
+--tape-sum 5872f74a1e5c5c85055f277696ea1717
+--start 24635
+--sim-load-config machine=128

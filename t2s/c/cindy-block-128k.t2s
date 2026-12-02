@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0044486/CindyBlock.tap.zip
+--tape-name "CindyBlock.tap"
+--tape-sum 0e0fb0d72a34a5de0bba709fb4a15b88
+--start 48747
+--sim-load-config machine=128

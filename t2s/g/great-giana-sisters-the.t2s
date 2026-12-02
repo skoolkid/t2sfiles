@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046358/GreatGianaSistersThe(48K).tap.zip
+--tape-name "GreatGianaSistersThe(48K).tap"
+--tape-sum 38e3485ac68c58201fc3cad9b137fede
+--start 49191
+--sim-load-config finish-tape=1

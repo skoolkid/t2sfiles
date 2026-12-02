@@ -612,6 +612,7 @@
 0044303 ADD *    Crusade
 0044432 ADD *    Driver
 0044444 NAG *    Educational Software Selection - Spectrum 1
+0045633 RUI *    Lone Wolf - Flight from the Dark
 0045685 ADD *    Asgard
 0045751 ADD *    Castle
 0045798 ADD *    Cavern

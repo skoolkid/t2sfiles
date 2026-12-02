@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0043902/EnElRioAquel.tap.zip
+--tape-name "EnElRioAquel.tap"
+--tape-sum b4247ad0b5e24a6daf7be5d880b633df
+--start 1343
+--sim-load-config finish-tape=1

@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0045821/BubbleGhost.tap.zip
+--tape-name "BubbleGhost.tap"
+--tape-sum b6bf30b5399af6df46abeecca0873129
+--start 31488
+--sim-load-config machine=128

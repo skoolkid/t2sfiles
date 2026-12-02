@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0040217/MineAliens.tap.zip
+--tape-name "MineAliens.tap"
+--tape-sum 25623b718bdf86a142a7d02d475c9027
+--start 1343
+--sim-load-config finish-tape=1

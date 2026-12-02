@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0043275/DontTry.tap.zip
+--tape-name "DontTry.tap"
+--tape-sum e882f67c7a9f689a7b58547aff3530c5
+--start 1343
+--sim-load-config finish-tape=1

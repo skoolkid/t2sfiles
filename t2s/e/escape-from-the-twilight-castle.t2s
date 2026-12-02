@@ -1,0 +1,6 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0044489/EscapeFromTheTwilightCastle.tap.zip
+--tape-name "EscapeFromTheTwilightCastle.tap"
+--tape-sum 050bc56058bef6789ce8950cb2b32530
+--start 24832
+--sim-load-config machine=128
+--sim-load-config finish-tape=1
