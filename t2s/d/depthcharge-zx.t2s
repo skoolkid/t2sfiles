@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046496/DepthchargeZX.tap.zip
+--tape-name "DepthchargeZX.tap"
+--tape-sum 454370a0a05701214064a37e8f384f87
+--start 1343
+--sim-load-config finish-tape=1

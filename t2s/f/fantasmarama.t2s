@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046524/Fantasmarama.tap.zip
+--tape-name "Fantasmarama.tap"
+--tape-sum f368f78d4d19741cd01c23e5cf463fc1
+--start 1343
+--sim-load-config finish-tape=1

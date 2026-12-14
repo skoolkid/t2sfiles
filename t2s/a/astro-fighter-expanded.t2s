@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046521/AstroFighter(Expanded).tap.zip
+--tape-name "AstroFighter(Expanded).tap"
+--tape-sum 04729fe7f9baf46fdc4b09f2a7e8548d
+--start 1343
+--sim-load-config finish-tape=1

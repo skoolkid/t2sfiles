@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0039905/BankRaid.tap.zip
+--tape-name "BankRaid.tap"
+--tape-sum b0e43943faf0533bba609cf4254ccb59
+--start 1343
+--sim-load-config finish-tape=1

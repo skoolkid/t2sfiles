@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046503/SuperTank.tap.zip
+--tape-name "SuperTank.tap"
+--tape-sum 660f2f3f9f87c1680a3eefe990435816
+--start 32768
+--sim-load-config machine=128

@@ -1,0 +1,6 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046467/SevenBloksZXBASIC.tap.zip
+--tape-name "SevenBloksZXBASIC.tap"
+--tape-sum 8e31cc3ef84454b010b3482129c2f15d
+--start 23316
+--sim-load-config machine=128
+--sim-load-config finish-tape=1

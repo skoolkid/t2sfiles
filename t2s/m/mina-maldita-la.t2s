@@ -1,0 +1,6 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0045591/MinaMalditaLa.tap.zip
+--tape-name "MinaMalditaLa.tap"
+--tape-sum a835c2a06e44689103f1b0dd34950eb0
+--start 1343
+--sim-load-config finish-tape=1
+--sim-load-config 'load=LOAD "": RUN'

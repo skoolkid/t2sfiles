@@ -239,44 +239,12 @@
         ],
         "name": "MR Jones Computer Games Tape 40"
     },
-    "0017869": {
-        "contents": [
-            "------- Tiny Pacman",
-            "------- Tiny Pacman 2",
-            "------- Tiny Pacman 3",
-            "------- Line Invaders 1a",
-            "------- Line Invaders 1b",
-            "------- Line Invaders 2a",
-            "------- Line Invaders 2b"
-        ],
-        "name": "1 Line Classics"
-    },
-    "0017873": {
-        "contents": [
-            "------- Skier",
-            "------- Toader",
-            "------- Sheepdog Trials",
-            "------- Titan Lander",
-            "------- City Bomber"
-        ],
-        "name": "1 Line Action"
-    },
     "0018342": {
         "contents": [
             "------- Othello",
             "------- Othello PvP"
         ],
         "name": "1 Line Othello"
-    },
-    "0019030": {
-        "contents": [
-            "------- Simon",
-            "------- Blackjack",
-            "------- Matching Cards",
-            "------- Memory",
-            "------- Memory PvP"
-        ],
-        "name": "1 Line Mind"
     },
     "0019362": {
         "contents": [
@@ -330,25 +298,6 @@
             "0044754 Missile"
         ],
         "name": "Sinclair User Club issue 04"
-    },
-    "0025134": {
-        "contents": [
-            "------- Batmaster",
-            "------- Batmaster 2",
-            "------- Mutant Fungi",
-            "------- Biscuit Snake",
-            "------- Worm Battle PvP"
-        ],
-        "name": "1 Line Arcade"
-    },
-    "0025224": {
-        "contents": [
-            "------- Connect 4 PvP",
-            "------- Conexao PvP",
-            "------- Complica PvP",
-            "------- Quixo+ PvP"
-        ],
-        "name": "1 Line Board"
     },
     "0025314": {
         "contents": [

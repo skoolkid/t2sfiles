@@ -1,0 +1,5 @@
+https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0046502/LEAD.tap.zip
+--tape-name "LEAD.tap"
+--tape-sum 0bdfed9b843f83fdea6f5a703cbe90ac
+--start 32768
+--sim-load-config machine=128
